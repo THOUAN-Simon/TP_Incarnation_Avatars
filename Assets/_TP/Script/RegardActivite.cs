@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Animations.Rigging;
 
-// oriente le regard de l'opérateur vers un point précis
+// TP1 (adaptation TD2) : oriente le regard de l'opérateur vers un point précis
 // uniquement pendant l'état d'activité (Looking_Down), de concert avec ReactionApproche.
 // Principe mobilisé : Multi-Aim Constraint sur un Rig dédié et fondu de poids (TD2).
 public class RegardActivite : MonoBehaviour
